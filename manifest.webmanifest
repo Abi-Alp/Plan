@@ -1,0 +1,27 @@
+{
+  "id": "./",
+  "name": "برنامه‌ریز وظایف و کلاس‌ها",
+  "short_name": "برنامه‌ریز",
+  "description": "برنامه‌ریز فارسی وظایف و کلاس‌ها با تقویم شمسی",
+  "lang": "fa",
+  "dir": "rtl",
+  "start_url": "./?source=pwa",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "portrait",
+  "background_color": "#eef2f7",
+  "theme_color": "#2563eb",
+  "categories": ["productivity", "education"],
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"},
+    {"src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}
+  ],
+  "shortcuts": [
+    {"name": "وظیفهٔ جدید", "short_name": "وظیفه", "url": "./?new=1", "icons": [{"src": "icons/icon-192.png", "sizes": "192x192"}]},
+    {"name": "تایمر تمرکز", "short_name": "تمرکز", "url": "./?tab=focus", "icons": [{"src": "icons/icon-192.png", "sizes": "192x192"}]},
+    {"name": "آمار", "short_name": "آمار", "url": "./?tab=stats", "icons": [{"src": "icons/icon-192.png", "sizes": "192x192"}]}
+  ]
+}
